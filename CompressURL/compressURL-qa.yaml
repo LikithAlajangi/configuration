@@ -1,0 +1,11 @@
+
+build:
+  version: "1.0"
+
+accounts:
+  message: "Welcome to the URL SHORTNER QA APIs"
+  contactDetails:
+    name: "RAMU - QA tester"
+    email: "ramu12@gmail.com"
+  onCallSupport:
+    - 394939290202

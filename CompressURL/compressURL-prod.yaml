@@ -1,0 +1,11 @@
+
+build:
+  version: "1.0"
+
+accounts:
+  message: "Welcome to the URL SHORTNER PRODUCTION APIs"
+  contactDetails:
+    name: "Smita Das - product owner"
+    email: "simtadas02@gmail.com"
+  onCallSupport:
+    - 1234567890ß

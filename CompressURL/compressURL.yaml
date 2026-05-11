@@ -1,0 +1,11 @@
+
+build:
+  version: "1.0"
+
+accounts:
+  message: "Welcome to the URL SHORTNER LOCAL APIs"
+  contactDetails:
+    name: "LIKITH - DEV"
+    email: "likith283@gmail.com"
+  onCallSupport:
+    - 3949393929399
